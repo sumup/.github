@@ -9,11 +9,12 @@
 
 - [Node.js](https://github.com/sumup/sumup-ts)
 - [Python](https://github.com/sumup/sumup-py)
-- [Java](https://github.com/sumup/sumup-java)
+- [.NET](https://github.com/sumup/sumup-dotnet)
 - [Go](https://github.com/sumup/sumup-go)
 - [PHP](https://github.com/sumup/sumup-php)
 - [Rust](https://github.com/sumup/sumup-rs)
-- [.NET](https://github.com/sumup/sumup-dotnet) for C#, VB.NET, and F#
+- [Java](https://github.com/sumup/sumup-java)
+- [Ruby](https://github.com/sumup/sumup-ruby)
 - [AI Toolkit](https://github.com/sumup/sumup-ai)
 
 ## Mobile SDKs
@@ -25,10 +26,9 @@
 ## Developer Tools
 
 - [SumUp Developer Portal](https://github.com/sumup/sumup-developer)
-- [Postman collection](https://github.com/sumup/sumup-postman), also available within [Postman's API network](https://www.postman.com/sumupengineering/sumup-developers)
-- [SumUp Model Context Protocol (MCP) Server](https://github.com/sumup/sumup-mcp)
-- [OpenAPI](https://github.com/sumup/sumup-openapi) specification of the SumUp API
 - [Agent Skills](https://github.com/sumup/sumup-skills) for teaching agents how to build with SumUp
+- [OpenAPI](https://github.com/sumup/sumup-openapi) specification of the SumUp API and Postman and Bruno API collection.
+- [SumUp Model Context Protocol (MCP) Server](https://github.com/sumup/sumup-mcp)
 
 ## Open Source
 
