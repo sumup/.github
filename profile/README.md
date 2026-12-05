@@ -24,10 +24,10 @@
 
 ## Developer Tools
 
-- [AI Toolkit](https://github.com/sumup/sumup-ai) - TypeScript tools for AI agents and payment integration skills for coding assistants.
+- [SumUp AI](https://github.com/sumup/sumup-ai) - Plugins and skills for building SumUp payment integrations with coding assistants.
 - [SumUp Developer Portal](https://github.com/sumup/sumup-developer) - Source code for the developer portal.
 - [OpenAPI](https://github.com/sumup/sumup-openapi) - SumUp API specifications and collections for Postman and Bruno.
-- [SumUp Model Context Protocol (MCP) Server](https://github.com/sumup/sumup-mcp) - Connect AI assistants to your SumUp account.
+- [SumUp MCP Server](https://github.com/sumup/sumup-mcp) - Connect your AI assistant to your SumUp account through the hosted server. [Setup guide](https://developer.sumup.com/tools/llms/setup/).
 
 ## Open Source
 
